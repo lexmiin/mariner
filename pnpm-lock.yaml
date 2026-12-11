@@ -28,8 +28,8 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@storyblok/astro':
-        specifier: ^10.0.1
-        version: 10.4.0(astro@7.5.0(@types/node@26.6.11)(@typescript-eslint/types@8.74.0)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: ^11.0.0
+        version: 11.0.1(astro@7.5.0(@types/node@26.6.11)(@typescript-eslint/types@8.74.0)(jiti@2.7.0)(yaml@2.9.1))
       '@storyblok/richtext':
         specifier: ^5.3.0
         version: 5.5.2
@@ -990,13 +990,13 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@storyblok/astro@10.4.0':
-    resolution: {integrity: sha512-aGCLCvNFD/FzVc++92ZarUhjSM0fxOqj+GrAyZOINFFJ4M6Pp6ZczQ/dL6f+GOAQH9GxMKU+lMB54uRG0vAQOg==}
+  '@storyblok/astro@11.0.1':
+    resolution: {integrity: sha512-eKrPwbgpkYVDq/mrmAn4pgmGyNAmUUCWKP9dTS3uEGC6mAKk5QkHjZXF1XxdJsFqPPWlHLdp3dpPEYDHoRNHnA==}
     peerDependencies:
-      astro: ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0
+      astro: ^5.0.0 || ^6.0.0 || ^7.0.0
 
-  '@storyblok/js@6.5.0':
-    resolution: {integrity: sha512-Up0Ip1rWxSlsSXfYyjnhFaJHgU4zMVjxSc4ALTWrcV+sxZ0hYLOuHFWv3I+qoV5DnEJqd+hHnq5upH1wzKngEg==}
+  '@storyblok/live-preview@0.12.0':
+    resolution: {integrity: sha512-kVzx1dpYRDxrw1ARLaB9I079N0KxdPG0/HXteDULINN8BmcimUq3RS1SlKrGTbPeljn14knLrtmvBr5ENs8Jog==}
 
   '@storyblok/preview-bridge@2.12.0':
     resolution: {integrity: sha512-Ae7KHIjWLKJuzeLBjcAAB07fxPfEEO8EgUHBVnjmM4IJecIawuCwEHUQz3iNbNtnx2LZZTpuI89F2Vp2zd0+kw==}
@@ -1539,10 +1539,6 @@ packages:
 
   cacheable@2.5.0:
     resolution: {integrity: sha512-60cyAOytib/OzBw1JNSoSV/boK1AtHryDIjvVBk7XbN4ugfkM3+Sry7fEjNgPMGgOjuaZPAp8ruZ0Cxafwyq9g==}
-
-  camelcase@8.0.0:
-    resolution: {integrity: sha512-8WB3Jcas3swSvjIeA2yvCJ+Miyz5l1ZmB6HFb9R1317dt9LCQoswg/BGrmAmkWVEszSrrg4RwmO46qIm2OEnSA==}
-    engines: {node: '>=16'}
 
   caniuse-lite@1.0.30001830:
     resolution: {integrity: sha512-0TFl6VuW52V0JxUPXnqjNNxZ9I8bAH9to34KYZZBUWe/5yD+YBWda/mBXxlwnLLHm5LSoGyyo2KeuNheSJXywA==}
@@ -2594,9 +2590,6 @@ packages:
 
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
-
-  storyblok-js-client@7.9.1:
-    resolution: {integrity: sha512-SZebYdrPdLohetEvmEbHmNniJJeGI0od/MQ1zHGJ6USceGBDIILQF6OVOf15FbbZQTQoSMCiCUGH1+teNjp4EQ==}
 
   string-width@7.2.0:
     resolution: {integrity: sha512-tsaTIkKW9b4N+AEj+SVA+WhJzV7/zMhcSu78mLKWSk7cXMOSHsBKFWUs0fWwq8QyK3MgJBQRX6Gbi4kYbdvGkQ==}
@@ -3971,25 +3964,19 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@storyblok/astro@10.4.0(astro@7.5.0(@types/node@26.6.11)(@typescript-eslint/types@8.74.0)(jiti@2.7.0)(yaml@2.9.1))':
+  '@storyblok/astro@11.0.1(astro@7.5.0(@types/node@26.6.11)(@typescript-eslint/types@8.74.0)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@storyblok/js': 6.5.0
+      '@storyblok/live-preview': 0.12.0
       '@storyblok/richtext': 5.5.2
       astro: 7.5.0(@types/node@26.6.11)(@typescript-eslint/types@8.74.0)(jiti@2.7.0)(yaml@2.9.1)
-      camelcase: 8.0.0
-      morphdom: 2.7.8
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@storyblok/js@6.5.0':
+  '@storyblok/live-preview@0.12.0':
     dependencies:
       '@storyblok/preview-bridge': 2.12.0
-      '@storyblok/richtext': 5.5.2
-      storyblok-js-client: 7.9.1
-    transitivePeerDependencies:
-      - bufferutil
-      - utf-8-validate
+      morphdom: 2.7.8
 
   '@storyblok/preview-bridge@2.12.0':
     dependencies:
@@ -4671,8 +4658,6 @@ snapshots:
       hookified: 1.15.1
       keyv: 5.6.0
       qified: 0.10.1
-
-  camelcase@8.0.0: {}
 
   caniuse-lite@1.0.30001830: {}
 
@@ -5654,8 +5639,6 @@ snapshots:
   stackback@0.0.2: {}
 
   std-env@4.3.0: {}
-
-  storyblok-js-client@7.9.1: {}
 
   string-width@7.2.0:
     dependencies:
