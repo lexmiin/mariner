@@ -32,7 +32,7 @@ importers:
         version: 10.4.0(astro@7.5.2(@types/node@26.6.12)(@typescript-eslint/types@8.76.0)(jiti@2.7.0)(yaml@2.9.1))
       '@storyblok/richtext':
         specifier: ^5.3.0
-        version: 5.5.2
+        version: 5.5.3
       '@tailwindcss/vite':
         specifier: ^4.3.2
         version: 4.3.5(vite@8.4.4(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
@@ -1097,8 +1097,8 @@ packages:
   '@storyblok/preview-bridge@2.13.0':
     resolution: {integrity: sha512-ourc29D0t51sB6R9ZBttkTEaFqQqAepp+QEDZoRXxIQxEGpUm3FIsCibAm3B+gTZzNJc2Zcp2fIw+rwnzksBcQ==}
 
-  '@storyblok/richtext@5.5.2':
-    resolution: {integrity: sha512-fEcsUW5cyv8O0ZeMe1cDRYNG79qthfwFV53wgYFoBMvAHb1iyDPGe1tg5o4vnIx392ssCbA+1IyaQyoSnBczGg==}
+  '@storyblok/richtext@5.5.3':
+    resolution: {integrity: sha512-335Q8MHbFzG/nMIn4BhHlT1onqI0XxzexMtbA0fSkKDtQ4wQ+SxfopyCDXyzbXdVSO7rjN6Y5HJVqrZtXEygEQ==}
 
   '@stripe/react-stripe-js@3.11.0':
     resolution: {integrity: sha512-5L2Qsg68ELyDGdiQb6mnT4fgyl6V6GN4nJzGdKmVJ3CfbQFv1H157/LJTjJVyQGLN2bZ20cFYFMn2YwZ2TJElw==}
@@ -4133,7 +4133,7 @@ snapshots:
   '@storyblok/astro@10.4.0(astro@7.5.2(@types/node@26.6.12)(@typescript-eslint/types@8.76.0)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@storyblok/js': 6.6.0
-      '@storyblok/richtext': 5.5.2
+      '@storyblok/richtext': 5.5.3
       astro: 7.5.2(@types/node@26.6.12)(@typescript-eslint/types@8.76.0)(jiti@2.7.0)(yaml@2.9.1)
       camelcase: 8.0.0
       morphdom: 2.7.8
@@ -4144,7 +4144,7 @@ snapshots:
   '@storyblok/js@6.6.0':
     dependencies:
       '@storyblok/preview-bridge': 2.13.0
-      '@storyblok/richtext': 5.5.2
+      '@storyblok/richtext': 5.5.3
       storyblok-js-client: 7.9.2
     transitivePeerDependencies:
       - bufferutil
@@ -4154,7 +4154,7 @@ snapshots:
     dependencies:
       pure-parse: 1.1.0
 
-  '@storyblok/richtext@5.5.2':
+  '@storyblok/richtext@5.5.3':
     dependencies:
       '@floating-ui/dom': 1.8.1
       '@tiptap/core': 3.35.3(@tiptap/pm@3.35.3)
